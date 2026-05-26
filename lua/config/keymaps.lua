@@ -8,29 +8,8 @@
 --   vim.keymap.set("n", "gd", vim.lsp.buf.definition, { buffer = bufnr, desc = "Go to Definition" })
 -- end
 --
--- require("lspconfig").tsserver.setup({
---   on_attach = on_attach,
--- })
--- vim.keymap.set("n", "<leader>fT", function()
---   Snacks.terminal(nil, { win = { position = "left" } })
--- end, { desc = "Terminal left" })
---
--- vim.keymap.set("n", "<leader>tg", function()
---   Snacks.terminal.toggle({
---     name = "git",
---     cmd = vim.o.shell,
---   })
--- end, { desc = "Terminal: Lazygit" })
---
--- vim.keymap.set("n", "<leader>tn", function()
---   Snacks.terminal.toggle({
---     name = "node",
---     cmd = "node",
---   })
--- end, { desc = "Terminal: Node REPL" })
---
--- vim.keymap.set("n", "<leader>ts", function()
---   Snacks.terminal.toggle({
---     name = "shell",
---   })
--- end, { desc = "Terminal: Shell" })
+---- Remove LazyVim terminal mapping
+-- vim.keymap.del("n", "<C-/>")
+-- vim.keymap.del("t", "<C-/>")
+-- vim.keymap.del("n", "<C-_>")
+-- vim.keymap.del("t", "<C-_>")
