@@ -13,3 +13,12 @@
 -- vim.keymap.del("t", "<C-/>")
 -- vim.keymap.del("n", "<C-_>")
 -- vim.keymap.del("t", "<C-_>")
+
+-- Remove LazyVim's <A-j>/<A-k> move-line mappings.
+-- herdr can't always tell "Esc then j/k" apart from "Alt+j/k" when typed
+-- fast (both send the same bytes: 1B 6A / 1B 6B), so these kept firing
+-- "Move Line" by accident right after leaving insert mode.
+for _, mode in ipairs({ "n", "i", "v" }) do
+  pcall(vim.keymap.del, mode, "<A-j>")
+  pcall(vim.keymap.del, mode, "<A-k>")
+end

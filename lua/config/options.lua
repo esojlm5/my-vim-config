@@ -14,6 +14,8 @@ vim.g.lazyvim_python_ruff = "ruff"
 
 vim.opt.shell = "/bin/zsh"
 
+vim.opt.wrap = false -- don't soft-wrap long lines
+
 vim.g.lazyvim_eslint_auto_format = false
 
 -- vim.g.dbs = {
